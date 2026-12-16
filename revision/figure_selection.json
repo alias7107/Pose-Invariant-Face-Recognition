@@ -1,0 +1,5 @@
+{
+  "landmark_examples": [],
+  "augmentation_examples": [],
+  "note": "Leave a list empty to select training images automatically. To choose examples, replace landmark_examples with six dataset-relative paths and augmentation_examples with three dataset-relative training paths that have generated variants. Paths are relative to the original dataset root."
+}

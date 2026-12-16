@@ -1,0 +1,47 @@
+# Generated experiment outputs
+revision/outputs/
+outputs/
+
+# Datasets
+images/
+datasets/
+data/
+
+# Checkpoints and model weights
+checkpoints/
+checkpoint/
+weights/
+*.ckpt
+*.h5
+*.hdf5
+*.keras
+*.pb
+*.onnx
+*.pth
+*.pt
+*.weights
+*.tflite
+*.safetensors
+*.pkl
+events.out.tfevents.*
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.egg-info/
+.eggs/
+
+# OS files
+.DS_Store
