@@ -28,6 +28,7 @@ events.out.tfevents.*
 # Virtual environments
 .venv/
 .venv-model/
+.venv-cloud/
 venv/
 env/
 ENV/
