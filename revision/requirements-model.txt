@@ -1,0 +1,7 @@
+# Phase 3A model environment. CPU TensorFlow only.
+# CUDA builds and tensorflow-metal are intentionally omitted.
+# Do not install the repository root requirements.txt into this environment.
+keras==3.10.0
+numpy==1.26.4
+pillow==11.3.0
+tensorflow==2.16.2
